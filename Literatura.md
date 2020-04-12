@@ -1,6 +1,6 @@
 # Previous work mentioned in the shared task call
 
-* Daumé III and Campbell 2017
+* Hal Daumé III and Lyle Campbell (2007) [A Bayesian model for discovering typological implications](https://www.aclweb.org/anthology/P07-1009/). ACL Praha
 * Bjerva et al. 2019
 * Ponti et al. 2019
 
