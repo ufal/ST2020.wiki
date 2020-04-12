@@ -4,6 +4,7 @@
 * Johannes Bjerva, Robert Östling, Maria Han Veiga, Jörg Tiedemann, Isabelle Augenstein (2019) [What Do Language Representations Really Represent?](https://www.mitpressjournals.org/doi/full/10.1162/COLI_a_00351). Computational Linguistics
   * DZ: Zřejmě trénují language embeddings na vícejazyčném korpusu, potom zkoumají podobnost jazykových vektorů s podobností rysů ve WALSu.
 * Edoardo Maria Ponti, Helen O'Horan, Yevgeni Berzak, Ivan Vulić (2019) [Modeling Language Variation and Universals: A Survey on Typological Linguistics for Natural Language Processing](https://www.mitpressjournals.org/doi/full/10.1162/coli_a_00357). Computational Linguistics
+  * DZ: Dlouhej článek. Podle abstraktu jde o přehled, jak typologie pomáhá NLP, čili asi ne primárně o predikci typologie?
 
 # Other
 
