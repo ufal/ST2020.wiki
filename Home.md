@@ -1,1 +1,3 @@
 Welcome to the ST2020 wiki!
+
+Někdy kolem začátku semestru jsme se sice už jednou [registrovali](https://sigtyp.github.io/st2020-reg.html) (Dan + Ruda), ale nepřišel žádný potvrzovací e-mail, takže nemáme ani záznam o tom, co jsme tam napsali. Teď (12.4.2020) tedy znova, všichni tři (jména + e-maily), affiliation = "Charles University, Faculty of Mathematics and Physics, ÚFAL, Prague, Czechia", název týmu = "ÚFAL".
