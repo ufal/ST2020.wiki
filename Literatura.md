@@ -3,7 +3,7 @@
 * Hal Daumé III, Lyle Campbell (2007) [A Bayesian model for discovering typological implications](https://www.aclweb.org/anthology/P07-1009/). ACL Praha
 * Johannes Bjerva, Robert Östling, Maria Han Veiga, Jörg Tiedemann, Isabelle Augenstein (2019) [What Do Language Representations Really Represent?](https://www.mitpressjournals.org/doi/full/10.1162/COLI_a_00351). Computational Linguistics
   * DZ: Zřejmě trénují language embeddings na vícejazyčném korpusu, potom zkoumají podobnost jazykových vektorů s podobností rysů ve WALSu.
-* Ponti et al. 2019
+* Edoardo Maria Ponti, Helen O'Horan, Yevgeni Berzak, Ivan Vulić (2019) [Modeling Language Variation and Universals: A Survey on Typological Linguistics for Natural Language Processing](https://www.mitpressjournals.org/doi/full/10.1162/coli_a_00357). Computational Linguistics
 
 # Other
 
