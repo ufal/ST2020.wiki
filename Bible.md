@@ -1,6 +1,7 @@
 Máme asi 1800 textů biblí pro asi 1400 jazyků, jsou v `/net/data/bible/`.
 
 V dev datech máme 83 jazyků, z nichž pro 25 máme i bibli a pro 58 ji nemáme, tj. pokrytí dev jazyků biblema je asi 30%.
+Konkrétní seznamy těch matchů a nematchů jsou v `scripts/bible`
 
 wc - print newline, word, and byte counts for each file
 
